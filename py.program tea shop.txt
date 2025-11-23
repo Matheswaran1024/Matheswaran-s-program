@@ -1,0 +1,27 @@
+print("===== WELCOME TO MATHESWARAN TEA SHOP =====")
+
+menu = {
+    1: ("Tea", 10),
+    2: ("Coffee", 15),
+    3: ("Milk", 12),
+    4: ("Boost", 20),
+    5: ("Horlicks", 22)
+}
+
+total = 0
+
+print("1. Tea - 10")
+print("2. Coffee - 15")
+print("3. Milk - 12")
+print("4. Boost - 20")
+print("5. Horlicks - 22")
+
+while True:
+    c = int(input("Enter item number (0 to stop): "))
+    if c == 0:
+        break
+    if c in menu:
+        q = int(input("Enter quantity: "))
+        total = total + menu[c][1] * q
+
+print("Total Amount =", total)
